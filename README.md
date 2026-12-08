@@ -69,19 +69,6 @@ Passionate about engineering reliable systems, maintaining financial data integr
 
 *Selected engineering projects and technical implementations coming soon.*
 
-## GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mex42o&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent&amp;rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mex42o&amp;layout=compact&amp;hide_border=true&amp;theme=transparent" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mex42o&amp;theme=github-compact&amp;hide_border=true&amp;area=true" alt="Contribution activity graph" />
-</p>
-
----
-
 ## Connect
 
 <p>
