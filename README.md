@@ -2,9 +2,16 @@
 
 ### Senior Software Engineer · Java · Spring Boot · Distributed Systems
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Reliable+Distributed+Systems;Engineering+Scalable+Backend+Platforms;Designing+Event-Driven+Microservices;Solving+Complex+Fintech+Challenges](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&duration=3500\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Building+Reliable+Distributed+Systems;Engineering+Scalable+Backend+Platforms;Designing+Event-Driven+Microservices;Solving+Complex+Fintech+Challenges)" alt="Animated introduction" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3500&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+Reliable+Distributed+Systems;Engineering+Scalable+Backend+Platforms;Designing+Event-Driven+Microservices;Solving+Complex+Fintech+Challenges" alt="Building reliable distributed systems, scalable backend platforms, and event-driven microservices for fintech" />
+</p>
 
-\<p align="center">   \<a href="[https://github.com/Mex42o](https://github.com/Mex42o)">     \<img src="[https://img.shields.io/badge/GitHub-Mex42o-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Mex42o-181717?style=flat-square\&logo=github)" />   \</a>   \<img src="[https://img.shields.io/badge/Java-Expert-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-Expert-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Spring_Boot-Backend-6DB33F?style=flat-square&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-Backend-6DB33F?style=flat-square\&logo=springboot\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Focus-Distributed_Systems-2563EB?style=flat-square](https://img.shields.io/badge/Focus-Distributed_Systems-2563EB?style=flat-square)" /> \</p>
+<p align="center">
+  <a href="https://github.com/Mex42o"><img src="https://img.shields.io/badge/GitHub-Mex42o-181717?style=flat-square&amp;logo=github" alt="Mex42o on GitHub" /></a>
+  <img src="https://img.shields.io/badge/Java-Expert-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java Expert" />
+  <img src="https://img.shields.io/badge/Spring_Boot-Backend-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot Backend" />
+  <img src="https://img.shields.io/badge/Focus-Distributed_Systems-2563EB?style=flat-square" alt="Focus on Distributed Systems" />
+</p>
 
 ---
 
@@ -20,27 +27,33 @@ Passionate about engineering reliable systems, maintaining financial data integr
 
 **Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,typescript,javascript,cs](https://skillicons.dev/icons?i=java,python,typescript,javascript,cs)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,typescript,javascript,cs" alt="Java, Python, TypeScript, JavaScript, and C#" />
+</p>
 
 **Backend & Frameworks**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,nodejs,dotnet,graphql](https://skillicons.dev/icons?i=spring,nodejs,dotnet,graphql)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,dotnet,graphql" alt="Spring, Node.js, .NET, and GraphQL" />
+</p>
 
 **Databases & Messaging**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,redis,kafka,rabbitmq](https://skillicons.dev/icons?i=postgres,mysql,redis,kafka,rabbitmq)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,kafka,rabbitmq" alt="PostgreSQL, MySQL, Redis, Apache Kafka, and RabbitMQ" />
+</p>
 
 **Cloud & Infrastructure**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,jenkins,githubactions](https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,jenkins,githubactions)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,jenkins,githubactions" alt="AWS, Azure, Docker, Kubernetes, Terraform, Jenkins, and GitHub Actions" />
+</p>
 
 **Frontend**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,angular](https://skillicons.dev/icons?i=react,angular)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,angular" alt="React and Angular" />
+</p>
 
 ## Engineering Focus
 
@@ -58,14 +71,24 @@ Passionate about engineering reliable systems, maintaining financial data integr
 
 ## GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Mex42o&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Mex42o\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" alt="GitHub statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mex42o&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=Mex42o\&layout=compact\&hide_border=true\&theme=transparent)" alt="Most used languages" /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mex42o&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent&amp;rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mex42o&amp;layout=compact&amp;hide_border=true&amp;theme=transparent" alt="Most used languages" />
+</p>
 
-\<p align="center">   \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Mex42o&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Mex42o\&theme=github-compact\&hide_border=true\&area=true)" alt="Contribution activity graph" /> \</p>
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mex42o&amp;theme=github-compact&amp;hide_border=true&amp;area=true" alt="Contribution activity graph" />
+</p>
 
 ---
 
 ## Connect
 
-\<p>   \<a href="mailto\:diclaud.charmant.best\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Mex42o](https://github.com/Mex42o)">     \<img src="[https://img.shields.io/badge/GitHub-Mex42o-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Mex42o-181717?style=flat-square\&logo=github)" />   \</a> \</p>
+<p>
+  <a href="mailto:diclaud.charmant.best@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Contact Diclaud by email" /></a>
+  <a href="https://github.com/Mex42o"><img src="https://img.shields.io/badge/GitHub-Mex42o-181717?style=flat-square&amp;logo=github" alt="Mex42o on GitHub" /></a>
+</p>
 
-\<p align="center">   \<sub>Engineering reliable systems. Building scalable solutions. Continuously learning.\</sub> \</p>
+<p align="center">
+  <sub>Engineering reliable systems. Building scalable solutions. Continuously learning.</sub>
+</p>
