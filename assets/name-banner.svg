@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="160" viewBox="0 0 800 160" role="img" aria-labelledby="title">
+  <title id="title">Diclaud Charmant</title>
+
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1">
+      <stop stop-color="#102d43" />
+      <stop offset=".52" stop-color="#101e33" />
+      <stop offset="1" stop-color="#221d3b" />
+    </linearGradient>
+    <linearGradient id="accent" gradientUnits="userSpaceOnUse" x1="28" x2="772">
+      <stop stop-color="#5de1da" />
+      <stop offset="1" stop-color="#ae9aff" />
+    </linearGradient>
+    <linearGradient id="name-color" gradientUnits="userSpaceOnUse" x1="144" x2="656">
+      <stop stop-color="#a9f4e8" />
+      <stop offset=".48" stop-color="#f3f7ff" />
+      <stop offset="1" stop-color="#c9baff" />
+    </linearGradient>
+    <linearGradient id="highlight">
+      <stop stop-color="#fff" stop-opacity="0" />
+      <stop offset=".5" stop-color="#fff" stop-opacity=".96" />
+      <stop offset="1" stop-color="#fff" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#b4d8f4" opacity=".23" />
+    </pattern>
+    <clipPath id="panel-bounds">
+      <rect x="1" y="1" width="798" height="158" rx="20" />
+    </clipPath>
+    <clipPath id="name-reveal">
+      <rect class="reveal" x="143" y="36" width="514" height="76" />
+    </clipPath>
+    <text id="name" x="144" y="98" textLength="512" lengthAdjust="spacingAndGlyphs" font-family="Consolas, 'Liberation Mono', monospace" font-size="61" font-weight="700">Diclaud Charmant</text>
+    <mask id="name-shape" maskUnits="userSpaceOnUse" x="143" y="36" width="514" height="76">
+      <use href="#name" fill="#fff" />
+    </mask>
+  </defs>
+
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal {
+        transform-origin: 143px 0;
+        animation: type-name 1.2s steps(15, end) both;
+      }
+      .sheen {
+        animation: sweep-name 7s 1.25s ease-in-out infinite both;
+      }
+    }
+
+    @keyframes type-name {
+      from { transform: scaleX(.0625); }
+      to { transform: scaleX(1); }
+    }
+    @keyframes sweep-name {
+      0% { transform: translateX(0); }
+      24%, 100% { transform: translateX(680px); }
+    }
+  </style>
+
+  <g clip-path="url(#panel-bounds)">
+    <rect width="800" height="160" fill="url(#panel)" />
+    <path d="M0 0h144L70 160H0zM656 160L730 0h70v160z" fill="url(#dots)" />
+    <path d="M0 0h158L83 160M642 160L717 0h83" fill="none" stroke="#b0ccec" stroke-opacity=".15" />
+  </g>
+  <rect x="1" y="1" width="798" height="158" rx="20" fill="none" stroke="#3e5870" />
+  <path d="M28 46V29h17m710 102h17v-17" fill="none" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" />
+
+  <g clip-path="url(#name-reveal)">
+    <use href="#name" fill="url(#name-color)" />
+    <g mask="url(#name-shape)">
+      <rect class="sheen" x="-32" y="36" width="136" height="76" fill="url(#highlight)" />
+    </g>
+  </g>
+  <path d="M359 123h82" fill="none" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" />
+</svg>

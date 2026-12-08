@@ -1,4 +1,6 @@
-# Diclaud Charmant
+<h1 align="center">
+  <img src="./assets/name-banner.svg" width="800" alt="Diclaud Charmant" />
+</h1>
 
 ### Senior Software Engineer · Java · Spring Boot · Distributed Systems
 
